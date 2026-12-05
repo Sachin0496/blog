@@ -6105,3 +6105,11 @@
     - multimodal
     - local-ai
     - moe
+
+- local: sensenovakv
+  date: December 5, 2026
+  tags:
+    - research
+    - llm
+    - inference
+    - efficiency
